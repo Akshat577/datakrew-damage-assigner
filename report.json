@@ -1,0 +1,407 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-14T12:01:12.322236+00:00",
+  "summary": {
+    "total_photos": 5,
+    "total_damages": 15,
+    "assigned_damages": 15,
+    "unassigned_damages": 0,
+    "warnings_count": 0
+  },
+  "photos": [
+    {
+      "image_id": "car01_front_bumper",
+      "car_id": "car01",
+      "width": 1280,
+      "height": 960,
+      "findings": [
+        {
+          "damage_id": "d1",
+          "damage_type": "dent",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p1",
+              "part_name": "front_bumper",
+              "part_score": 1.0,
+              "confidence": 1.0,
+              "overlap_ratio": 1.0,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "damage_id": "d2",
+          "damage_type": "crack",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p1",
+              "part_name": "front_bumper",
+              "part_score": 1.0,
+              "confidence": 0.9267,
+              "overlap_ratio": 0.8779,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "damage_id": "d3",
+          "damage_type": "dent",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p2",
+              "part_name": "hood",
+              "part_score": 1.0,
+              "confidence": 0.9267,
+              "overlap_ratio": 0.8779,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "damage_id": "d4",
+          "damage_type": "crack",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p5",
+              "part_name": "front_grille",
+              "part_score": 1.0,
+              "confidence": 1.0,
+              "overlap_ratio": 1.0,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "unassigned_damages": [],
+      "part_summary": {
+        "front_bumper": [
+          "crack",
+          "dent"
+        ],
+        "front_grille": [
+          "crack"
+        ],
+        "hood": [
+          "dent"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "image_id": "car02_side_door",
+      "car_id": "car02",
+      "width": 1280,
+      "height": 960,
+      "findings": [
+        {
+          "damage_id": "d1",
+          "damage_type": "broken_glass",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p1",
+              "part_name": "front_right_window",
+              "part_score": 1.0,
+              "confidence": 0.964,
+              "overlap_ratio": 0.94,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": [
+            "suppressed_overlap:p2",
+            "suppressed_overlap:p3"
+          ]
+        },
+        {
+          "damage_id": "d2",
+          "damage_type": "dent",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p2",
+              "part_name": "front_right_door",
+              "part_score": 1.0,
+              "confidence": 0.9809,
+              "overlap_ratio": 0.9681,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": [
+            "suppressed_overlap:p4"
+          ]
+        },
+        {
+          "damage_id": "d3",
+          "damage_type": "scratch",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p2",
+              "part_name": "front_right_door",
+              "part_score": 1.0,
+              "confidence": 0.8217,
+              "overlap_ratio": 0.7028,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            },
+            {
+              "part_id": "p4",
+              "part_name": "front_right_fender",
+              "part_score": 1.0,
+              "confidence": 0.5888,
+              "overlap_ratio": 0.3146,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": [
+            "suppressed_overlap:p1"
+          ]
+        },
+        {
+          "damage_id": "d4",
+          "damage_type": "dent",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p4",
+              "part_name": "front_right_fender",
+              "part_score": 1.0,
+              "confidence": 0.9925,
+              "overlap_ratio": 0.9875,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "damage_id": "d5",
+          "damage_type": "broken_glass",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p3",
+              "part_name": "front_right_mirror",
+              "part_score": 1.0,
+              "confidence": 1.0,
+              "overlap_ratio": 1.0,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": [
+            "suppressed_overlap:p2",
+            "suppressed_overlap:p4"
+          ]
+        }
+      ],
+      "unassigned_damages": [],
+      "part_summary": {
+        "front_right_door": [
+          "dent",
+          "scratch"
+        ],
+        "front_right_fender": [
+          "dent",
+          "scratch"
+        ],
+        "front_right_mirror": [
+          "broken_glass"
+        ],
+        "front_right_window": [
+          "broken_glass"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "image_id": "car03_rear_taillight",
+      "car_id": "car03",
+      "width": 1280,
+      "height": 853,
+      "findings": [
+        {
+          "damage_id": "d1",
+          "damage_type": "broken_lamp",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p1",
+              "part_name": "rear_left_light",
+              "part_score": 1.0,
+              "confidence": 0.9995,
+              "overlap_ratio": 0.9992,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": [
+            "suppressed_overlap:p2",
+            "suppressed_overlap:p4"
+          ]
+        },
+        {
+          "damage_id": "d2",
+          "damage_type": "dent",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p2",
+              "part_name": "trunk_lid",
+              "part_score": 1.0,
+              "confidence": 1.0,
+              "overlap_ratio": 1.0,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "damage_id": "d3",
+          "damage_type": "scratch",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p2",
+              "part_name": "trunk_lid",
+              "part_score": 1.0,
+              "confidence": 1.0,
+              "overlap_ratio": 1.0,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "unassigned_damages": [],
+      "part_summary": {
+        "rear_left_light": [
+          "broken_lamp"
+        ],
+        "trunk_lid": [
+          "dent",
+          "scratch"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "image_id": "car04_flat_tyre",
+      "car_id": "car04",
+      "width": 1280,
+      "height": 720,
+      "findings": [
+        {
+          "damage_id": "d1",
+          "damage_type": "flat_tyre",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p1",
+              "part_name": "rear_left_tyre",
+              "part_score": 1.0,
+              "confidence": 0.9909,
+              "overlap_ratio": 0.9848,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        },
+        {
+          "damage_id": "d2",
+          "damage_type": "scratch",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p2",
+              "part_name": "rear_bumper",
+              "part_score": 1.0,
+              "confidence": 1.0,
+              "overlap_ratio": 1.0,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": []
+        }
+      ],
+      "unassigned_damages": [],
+      "part_summary": {
+        "rear_bumper": [
+          "scratch"
+        ],
+        "rear_left_tyre": [
+          "flat_tyre"
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "image_id": "car05_windshield_crack",
+      "car_id": "car05",
+      "width": 1280,
+      "height": 960,
+      "findings": [
+        {
+          "damage_id": "d1",
+          "damage_type": "crack",
+          "damage_score": 1.0,
+          "status": "assigned",
+          "assigned_parts": [
+            {
+              "part_id": "p1",
+              "part_name": "windshield",
+              "part_score": 1.0,
+              "confidence": 0.9994,
+              "overlap_ratio": 0.9989,
+              "distance_px": 0.0,
+              "assignment_method": "overlap"
+            }
+          ],
+          "notes": [
+            "suppressed_overlap:p2"
+          ]
+        }
+      ],
+      "unassigned_damages": [],
+      "part_summary": {
+        "windshield": [
+          "crack"
+        ]
+      },
+      "warnings": []
+    }
+  ]
+}

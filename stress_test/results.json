@@ -1,0 +1,52 @@
+[
+  {
+    "scenario": "Baseline (Clean GT)",
+    "runs": 5,
+    "photo_pass": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "exact_finding_rate": 1.0,
+    "unassigned_rate": 0.0
+  },
+  {
+    "scenario": "1. Mask 160x160 + Shift",
+    "runs": 100,
+    "photo_pass": 0.84,
+    "precision": 0.9770833333333333,
+    "recall": 0.9770833333333333,
+    "f1": 0.9770833333333333,
+    "exact_finding_rate": 0.9635000000000001,
+    "unassigned_rate": 0.0
+  },
+  {
+    "scenario": "2. Part Erosion + Dropout",
+    "runs": 100,
+    "photo_pass": 0.54,
+    "precision": 0.8639166666666667,
+    "recall": 0.7843333333333333,
+    "f1": 0.8094920634920635,
+    "exact_finding_rate": 0.7616666666666667,
+    "unassigned_rate": 0.10616666666666666
+  },
+  {
+    "scenario": "3. Class/LR Noise + FP",
+    "runs": 100,
+    "photo_pass": 0.16,
+    "precision": 0.5652222222222223,
+    "recall": 0.6761666666666666,
+    "f1": 0.6077893217893218,
+    "exact_finding_rate": 0.6705,
+    "unassigned_rate": 0.10966666666666665
+  },
+  {
+    "scenario": "4. Combined (All 3)",
+    "runs": 100,
+    "photo_pass": 0.09,
+    "precision": 0.4925,
+    "recall": 0.5453333333333333,
+    "f1": 0.5028383838383838,
+    "exact_finding_rate": 0.5333333333333333,
+    "unassigned_rate": 0.1795
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "description": "Human-expert expected damage reports for the 5-photo ground-truth set (Part 2b).",
+  "photos": [
+    {
+      "image_id": "car01_front_bumper",
+      "car_id": "car01",
+      "findings": [
+        {"damage_id": "d1", "damage_type": "dent", "parts": ["front_bumper"]},
+        {"damage_id": "d2", "damage_type": "crack", "parts": ["front_bumper"]},
+        {"damage_id": "d3", "damage_type": "dent", "parts": ["hood"]},
+        {"damage_id": "d4", "damage_type": "crack", "parts": ["front_grille"]}
+      ],
+      "part_summary": {
+        "front_bumper": ["crack", "dent"],
+        "front_grille": ["crack"],
+        "hood": ["dent"]
+      }
+    },
+    {
+      "image_id": "car02_side_door",
+      "car_id": "car02",
+      "findings": [
+        {"damage_id": "d1", "damage_type": "broken_glass", "parts": ["front_right_window"]},
+        {"damage_id": "d2", "damage_type": "dent", "parts": ["front_right_door"]},
+        {"damage_id": "d3", "damage_type": "scratch", "parts": ["front_right_door", "front_right_fender"]},
+        {"damage_id": "d4", "damage_type": "dent", "parts": ["front_right_fender"]},
+        {"damage_id": "d5", "damage_type": "broken_glass", "parts": ["front_right_mirror"]}
+      ],
+      "part_summary": {
+        "front_right_door": ["dent", "scratch"],
+        "front_right_fender": ["dent", "scratch"],
+        "front_right_mirror": ["broken_glass"],
+        "front_right_window": ["broken_glass"]
+      }
+    },
+    {
+      "image_id": "car03_rear_taillight",
+      "car_id": "car03",
+      "findings": [
+        {"damage_id": "d1", "damage_type": "broken_lamp", "parts": ["rear_left_light"]},
+        {"damage_id": "d2", "damage_type": "dent", "parts": ["trunk_lid"]},
+        {"damage_id": "d3", "damage_type": "scratch", "parts": ["trunk_lid"]}
+      ],
+      "part_summary": {
+        "rear_left_light": ["broken_lamp"],
+        "trunk_lid": ["dent", "scratch"]
+      }
+    },
+    {
+      "image_id": "car04_flat_tyre",
+      "car_id": "car04",
+      "findings": [
+        {"damage_id": "d1", "damage_type": "flat_tyre", "parts": ["rear_left_tyre"]},
+        {"damage_id": "d2", "damage_type": "scratch", "parts": ["rear_bumper"]}
+      ],
+      "part_summary": {
+        "rear_bumper": ["scratch"],
+        "rear_left_tyre": ["flat_tyre"]
+      }
+    },
+    {
+      "image_id": "car05_windshield_crack",
+      "car_id": "car05",
+      "findings": [
+        {"damage_id": "d1", "damage_type": "crack", "parts": ["windshield"]}
+      ],
+      "part_summary": {
+        "windshield": ["crack"]
+      }
+    }
+  ]
+}
